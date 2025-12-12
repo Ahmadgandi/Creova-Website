@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Design Templates for Creators & Businesses</title>
+
+    <style>
+        /* Footer Styling */
+        .main-footer {
+            background: #2ecc71;
+            color: #0a0a0a;
+            padding: 50px 20px 20px;
+            font-family: "roboto", sans-serif;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .footer-section {
+            width: 30%;
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 12px;
+            color: #0a0a0a;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li a {
+            color: #0a0a0a;
+            text-decoration: none;
+            display: block;
+            padding: 3px 0;
+        }
+
+        .footer-section ul li a:hover {
+            color: #0a0a0a;
+        }
+
+        /* Social icons */
+        .social {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social .icon {
+            width: 32px;
+            height: 32px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 7px;
+            border-radius: 50%;
+            background: #f0eee9;
+            color: #0a0a0a;
+            transition: .3s;
+        }
+
+        .social .icon:hover {
+            background: #f0eee9;
+            color: #000;
+            transform: scale(1.15);
+        }
+
+        /* SVG size */
+        .social .icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Footer bottom */
+        .footer-bottom {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            color: #2ecc71;
+            border-top: 1px solid #f0eee9;
+            padding-top: 15px;
+        }
+
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0eee9;
+        }
+
+        /* HEADER */
+        header {
+            background: #2ecc71;
+            color: #f0eee9;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: #f0eee9;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #1e1e1e;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(to right, #0f172a, #16a34a);
+            padding: 140px 20px;
+            text-align: center;
+            color: #f0eee9;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+
+        .btn {
+            background: #2ecc71;
+            padding: 12px 25px;
+            font-size: 18px;
+            color: #f0eee9;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+            color: black;
+        }
+
+        /* SECTION TITLE */
+        .title {
+            text-align: center;
+            margin: 50px 0 20px;
+            font-size: 30px;
+        }
+
+        /* CATEGORIES */
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            background: #2ecc71;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+        }
+
+        .category:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+
+
+        /* PRODUCTS */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .product {
+            background: #0a0a0a;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .product img {
+            width: 60%;
+            height: 180px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+        }
+
+        .product p {
+            font-size: 14px;
+            color: #f0eee9;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* ORDER FORM */
+        .order-form {
+            max-width: 500px;
+            background: #f0eee9;
+            padding: 30px;
+            margin: 40px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .order-form input,
+        .order-form select,
+        .order-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #0a0a0a;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 40px;
+            text-align: center;
+            background: #2ecc71;
+            margin: 30px;
+            border-radius: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            max-width: 500px;
+            padding: 12px;
+            margin: 10px auto;
+            display: block;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            background: #111;
+            color: #f0eee9;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .newsletter input {
+            padding: 12px;
+            width: 280px;
+            border-radius: 5px;
+            border: none;
+            margin-right: 10px;
+        }
+
+        /* SOCIAL */
+        .social {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .social a {
+            margin: 0 12px;
+            font-size: 25px;
+            text-decoration: none;
+            color: #111;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>CREOVA</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Templates</Template></a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div id="hero" class="hero">
+        <h2>Premium templates for Creators</h2>
+        <p>Level up your brand with high-quality templates</p>
+        <button class="btn">Browse Templates</button>
+    </div>
+
+    <!-- CATEGORIES -->
+    <h2 class="title" id="categories">Explore Categories</h2>
+    <div class="categories">
+        <div class="category">Logo Templates</div>
+        <div class="category">Poster Templates</div>
+        <div class="category">Flyer Templates</div>
+        <div class="category">Business Cards</div>
+    </div>
+
+    <!-- PRODUCTS SECTION -->
+    <h2 class="title" id="products">Latest Templates</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="Flyer.jpg" alt="">
+            <h3>Flyer Templates</h3>
+            <p>High quality flyers for events and promotions.</p>
+            <div class="price">$50</div>
+            <button class="btn">Download Template</button>
+        </div>
+        <div class="product">
+            <img src="Logo.jpg" alt="">
+            <h3>Logo Templates</h3>
+            <p>Clean and modern logo pack ready to customize.</p>
+            <div class="price">$89</div>
+            <button class="btn">Download Template</button>
+        </div>
+
+        <div class="product">
+            <img src="Instagram Kits.jpg" alt="">
+            <h3>Instagram Kits</h3>
+            <p>Aesthetics posts and stories for creators..</p>
+            <div class="price">$59</div>
+            <button class="btn">Download Template</button>
+        </div>
+
+        <div class="product">
+            <img src="Business Cards.jpg" alt="">
+            <h3>Business Cards</h3>
+            <p>Professional layout to elevate your brand.</p>
+            <div class="price">$25</div>
+            <button class="btn">Download Template</button>
+        </div>
+    </div>
+
+    <!-- ORDER FORM -->
+    <h2 class="title" id="order">Place Your Order</h2>
+
+    <form class="order-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <input type="email" placeholder="Email Address">
+        <select>
+            <option>Select Template</option>
+            <option>Logo</option>
+            <option>Flyers</option>
+            <option>Instagram Kits</option>
+            <option>Poster Templates</option>
+        </select>
+        <input type="number" placeholder="Quantity" min="1">
+        <textarea placeholder="Delivery Address" rows="4"></textarea>
+
+        <button class="btn">Submit Order</button>
+    </form>
+
+    <!-- ABOUT SECTION -->
+    <div class="about">
+        <h2>About Creova</h2>
+
+        <p style="font-family: 'Arial ', sans-serif; color:#0a0a0a">
+
+
+
+            Creova is a digital design brand dedicated to providing high quality, ready to ise templates for
+            creators,
+            Businesses and professionals.Our focus is simple: make great design accesible to everyone.
+
+            We create modern, customizable templates that help you present your brand with confidence whether you're
+            building a logo, promoting an event, designing social media content, or upgrading your business
+            identity.
+            Each product is crafted with attention to detal, clean aesthetics, and practical use in mind.
+
+            At Creova, we believe good designs shouldn't be expensive. Our mission is to give you the tools you need
+            to
+            create to create fast, design better, and stand out effortlessly
+        </p>
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="newsletter">
+        <h2>Stay Updated with Creova</h2>
+        <p>Get updates on new Templates and special offers.</p>
+        <input type="email" placeholder="Enter your email">
+        <button class="btn">Subscribe</button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+
+            <!-- Company Info -->
+            <div class="footer-section">
+                <h3>Creova - Premium Design Templates</h3>
+                <p>Your home for modern, ready to use templates.</p>
+                <p><strong>Email:</strong> support@Creova.com</p>
+                <p><strong>Phone:</strong> +234 8131168149</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Customer Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Links -->
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social">
+
+                    <!-- Facebook -->
+                    <a href="#" class="icon" title="Facebook">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M22 12.07C22 6.48 17.52 2 11.93 2S2 6.48 2 12.07c0 5.02 3.66 9.19 8.44 9.93v-7.03H8.1v-2.9h2.34V9.41c0-2.32 1.38-3.61 3.5-3.61.99 0 2.03.18 2.03.18v2.24h-1.14c-1.12 0-1.47.7-1.47 1.42v1.7h2.5l-.4 2.9h-2.1V22c4.78-.74 8.44-4.91 8.44-9.93Z" />
+                        </svg>
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="#" class="icon" title="WhatsApp">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12.04 2C6.59 2 2.26 6.33 2.26 11.78c0 2.07.66 3.99 1.79 5.57L2 22l4.82-1.56a10.1 10.1 0 0 0 5.22 1.46c5.45 0 9.78-4.33 9.78-9.78C21.82 6.33 17.49 2 12.04 2Zm4.93 14.07c-.21.6-1.25 1.16-1.73 1.23-.45.07-1.02.1-1.64-.1-.38-.12-.86-.28-1.48-.55-2.62-1.14-4.33-3.82-4.46-4-.12-.17-1.07-1.42-1.07-2.7 0-1.27.67-1.9.9-2.16.23-.25.61-.37.97-.37.12 0 .23.01.33.01.28.01.42.03.6.47.23.57.78 1.97.85 2.11.07.14.12.3.02.47-.09.17-.14.27-.28.42-.14.15-.3.33-.43.44-.14.11-.29.23-.12.51.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.37 1.44.33.14.52.12.71-.07.19-.19.82-.96 1.04-1.29.23-.33.46-.28.78-.17.32.11 2.04.96 2.39 1.14.35.18.58.27.67.42.09.15.09.87-.12 1.47Z" />
+                        </svg>
+                    </a>
+
+                    <!-- Twitter/X -->
+                    <a href="#" class="icon" title="Twitter">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M22 5.75c-.77.35-1.6.58-2.46.69a4.26 4.26 0 0 0 1.87-2.34 8.37 8.37 0 0 1-2.68 1.03A4.21 4.21 0 0 0 11.1 8.1 11.95 11.95 0 0 1 3.2 4.22a4.19 4.19 0 0 0 1.3 5.62 4.18 4.18 0 0 1-1.9-.53v.05a4.22 4.22 0 0 0 3.37 4.13 4.24 4.24 0 0 1-1.89.07 4.22 4.22 0 0 0 3.94 2.93 8.46 8.46 0 0 1-5.24 1.8c-.34 0-.67-.02-.99-.06A12 12 0 0 0 8.29 20c7.55 0 11.68-6.25 11.68-11.68 0-.18 0-.36-.01-.53A8.35 8.35 0 0 0 22 5.75Z" />
+                        </svg>
+                    </a>
+
+                    <!-- Discord -->
+                    <a href="#" class="icon" title="Discord">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M20.32 4.07A19.74 19.74 0 0 0 15.82 3c-.2.35-.43.82-.59 1.2a18.23 18.23 0 0 0-6.46 0A13.4 13.4 0 0 0 8.19 3 19.7 19.7 0 0 0 3.68 4.08 17.4 17.4 0 0 0 2 13.18c1.18 1.57 3.52 3.16 3.52 3.16a14.8 14.8 0 0 0 1.74.88c.7.27 1.48.5 2.29.67 1.13.24 2.21.34 3.25.34a18.3 18.3 0 0 0 3.25-.34c.81-.17 1.59-.4 2.29-.67.88-.35 1.58-.75 2.22-1.14.63-.39 1.18-.8 1.74-1.34A17.4 17.4 0 0 0 22 13.18a17.4 17.4 0 0 0-1.68-9.11ZM9.61 14.91c-1 0-1.81-.91-1.81-2.02s.81-2.02 1.81-2.02c1 0 1.82.91 1.82 2.02s-.82 2.02-1.82 2.02Zm4.78 0c-1 0-1.82-.91-1.82-2.02s.82-2.02 1.82-2.02 1.82.91 1.82 2.02-.82 2.02-1.82 2.02Z" />
+                        </svg>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="#" class="icon" title="Instagram">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4A5.8 5.8 0 0 1 16.2 22H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm8.4 17.2a3.8 3.8 0 0 0 3.8-3.8V7.8a3.8 3.8 0 0 0-3.8-3.8H7.8A3.8 3.8 0 0 0 4 7.8v8.4a3.8 3.8 0 0 0 3.8 3.8h8.4ZM12 7.5A4.5 4.5 0 1 1 7.5 12 4.51 4.51 0 0 1 12 7.5Zm0 7.5a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm5-8.75a1.25 1.25 0 1 1-1.25-1.25A1.25 1.25 0 0 1 17 6.25Z" />
+                        </svg>
+                    </a>
+
+                    <!-- Reddit -->
+                    <a href="#" class="icon" title="Reddit">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2Zm3.78 8.38a1.3 1.3 0 0 0-1.3 1.3c0 .49.28.92.68 1.14-.52.4-1.3.66-2.16.66-.85 0-1.64-.26-2.16-.66.4-.22.68-.65.68-1.14a1.3 1.3 0 0 0-2.6 0c0 .49.28.92.68 1.14-.52.4-1.3.66-2.16.66a4.6 4.6 0 0 1-1.47-.24 5.98 5.98 0 0 0 9.18 0 4.6 4.6 0 0 1-1.47.24c-.85 0-1.64-.26-2.16-.66.4-.22.68-.65.68-1.14a1.3 1.3 0 0 0-1.3-1.3Z" />
+                        </svg>
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="#" class="icon" title="TikTok">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M17.7 6.25a4.8 4.8 0 0 1-2.9-2.3V3h-2.5v10.9a2.1 2.1 0 1 1-1.5-2V9.3a4.6 4.6 0 1 0 3.1 4.43V7.62a7.26 7.26 0 0 0 3.8 1.1V6.25Z" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <p class="footer-bottom">© 2025 ShopWave E-commerce | All Rights Reserved.</p>
+    </footer>
